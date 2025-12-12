@@ -1,0 +1,121 @@
+*{
+    margin:0px;
+    padding:0px;
+}
+.Banner-section{
+    background-image:url("https://www.w3schools.com/w3images/jeans.jpg");
+    height:500px;
+    padding:40px;
+    box-sizing:border-box;
+    background-size:cover;
+}
+.heading{
+    color:white;
+    font-weight:bolder;
+}
+.button{
+    background-color:black;
+    color:white;
+    padding:10px;
+}
+.container {
+  display: grid;
+  display:flex;
+  flex-direction:column;
+  grid-template-areas:
+    "nav"
+    "banner"
+    "card-section"
+    "subscription"
+    "Contact-section"
+    "footer";
+}
+.nav{
+    grid-area:nav;
+    display:flex;
+    flex-direction:row;
+    justify-content:space-between;
+    padding:10px;
+    align-items:center;
+    box-sizing:border-box;
+    height:80px;
+}
+.icon-container{
+    gap:20px;
+}
+.banner{
+    grid-area:banner;
+}
+.card-section{
+    padding:30px;
+    grid-area:card-section;
+    display:grid;
+    grid-template-columns:repeat(auto-fit, minmax(350px, 1fr));
+    gap:30px;
+}
+.subscription{
+    grid-area:subscription;
+}
+.image{
+    width:250px;
+    height:250px;
+}
+.input1{
+    width:200px;
+    padding:8px;
+    gap:10px;
+    margin:10PX;
+}
+.button1{
+    width:220px;
+    padding:10px;
+    background-color:black;
+    color:white;
+    margin:10px;
+}
+.Contact-section{
+    display:grid;
+    display:flex;
+    flex-direction:column;
+    padding:30px;
+    place-content:center center;
+    grid-area:Contact-section;
+}
+.footer{
+    grid-area:fotter;
+    height:100px;
+    box-sizing:border-box;
+    display:grid;
+    color:white;
+    background-color:black;
+    place-content: center center;
+}
+.subscription{
+    background-color:black;
+    background-size:cover;
+    padding:30px;
+}
+.sub-heading{
+    color:white;
+    margin:10px;
+}
+.sub-paragraph{
+    color:white;
+    margin:10px;
+}
+.sub-input{
+    width:1200px;
+    padding:10px;
+}
+            
+.sub-button{
+    background-color:red;
+    color:white;
+    padding:10px;
+    width:200px;
+}
+.input-button-container{
+    display:flex;
+    flex-direction:column;
+    margin:10px;
+}
